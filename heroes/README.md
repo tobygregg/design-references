@@ -1,5 +1,8 @@
 # Hero archetypes
 
+> **Read `proportionate-design.md` first (Dec 2026).** The default hero is now the calm full-bleed photo with a bottom-weighted gradient, a 3 to 6 word headline and at most two buttons (upclimbing.gg and the SarniaSites Ridgeline build; see `guides/reference-teardowns.md`). The 14 archetypes below are for tier L businesses with a strong, unusual asset, and they are never required.
+
+
 Real screenshots (desktop, Nov 2026) sorted by composition. Look at the images in a folder before you choose it; the file names say what to notice. **Pick the archetype from the client's strongest real asset** (a great job photo, a strong logo mark, a recognisable van, the owner, a clear before/after, a service that suits a diagram), and pick one the last few SarniaSites builds did not use (see `../guides/house-fingerprint.md`).
 
 Risk = how easily it turns into a template. High-risk archetypes are allowed only when the shape or motif comes from this client's trade or brand.

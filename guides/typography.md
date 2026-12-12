@@ -1,5 +1,8 @@
 # Typography
 
+> **Read `proportionate-design.md` first (Dec 2026).** Fonts are chosen from the business's personality, not rotated to be different. Start with `fonts-and-colour-shortlist.md`; the big pool below is for tier L builds with a strong personality. The retired list below stays as a caution, but a sturdy face that fits the brand beats an exotic one that does not.
+
+
 Changing the type is the fastest single upgrade, and the easiest place to slip into a default. Choose **one characterful display face** and **one quiet, readable body face**, plus at most one accent voice (handwriting for captions, mono for prices/phone numbers). All self-hosted from @fontsource with the OFL licence kept.
 
 ## Never (lint fails these)

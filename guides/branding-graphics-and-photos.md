@@ -1,5 +1,8 @@
 # Branding, graphics and photos
 
+> **Read `proportionate-design.md` first (Dec 2026).** The default is the logo plus real photos. One custom drawn detail at most for tier M/L. Photos must carry information; do not add images to fill space.
+
+
 ## A one-page brand system per client (decide before coding)
 
 Mark (full, compact, mono) · colour roles · type pair + axis values · **one motif** · **one photo treatment** · illustration rules (stroke width, corner style, fill colours) · three voice words. Write it as the design plan; it becomes `tailwind.config.js` and the SVG sprite.

@@ -1,5 +1,8 @@
 # Motion and interaction
 
+> **Read `proportionate-design.md` first (Dec 2026).** The budget below is now the ceiling, not the target. Default for tier S and M: one short hero entrance, feedback micro-interactions, reduced motion respected, and almost nothing else. Ambient loops, scroll-scrubbed motifs and signature animations are for tier L only, and only if they carry the service.
+
+
 Motion has three jobs: **show a state change, direct attention, express the brand's personality**. Anything doing none of the three goes.
 
 ## Budget per site

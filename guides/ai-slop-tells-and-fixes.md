@@ -1,5 +1,10 @@
 # AI-slop tells and their fixes
 
+> **Overdoing it is a tell too.** A small business with a collage hero, a ticker, floating cards, three motifs and ambient loops reads as machine-made just as much as a purple gradient does: nothing was chosen, more was added. Add the filter below to `proportionate-design.md`, never instead of it.
+
+**Over-design tells (added Dec 2026):** more than about six distinct elements in the hero; stats, badges, chips, tickers, stickers and scroll cues all at once; a decorative image in every section; three or more different motifs; ambient loops on a small-business site; sections that exist only because websites usually have them; an illustration where a photo of the real work would do; a hero where the headline and call button are not on the first 390px screen.
+
+
 AI-built sites converge on the statistical middle of the web ("distributional convergence", Anthropic, Nov 2025). The look is now **measurable**: a Playwright scan of 1,590 Show HN sites found 22% with four or more of these patterns (Krebs, Apr 2026). Banning the first wave creates a second; any escape route written into a prompt becomes the next default — including our own (see `house-fingerprint.md`). You need both a **direction** (decisions sourced from the client) and a **filter** (this list + `tools/slop-lint.mjs`).
 
 The test for every element: *did someone choose this for this business, or is it a default?*

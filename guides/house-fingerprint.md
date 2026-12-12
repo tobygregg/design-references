@@ -1,5 +1,7 @@
 # The studio's own fingerprint — don't repeat it
 
+> **Updated Dec 2026.** The old rule "every build must use a different display font, hero archetype and signature idea from the last eight builds" pushed the routine into odd, over-built choices for small businesses. It is replaced by: **choose type, colour and hero from the client's brand and photos** (`proportionate-design.md`, `fonts-and-colour-shortlist.md`). The only house-check left is cheap: don't copy the immediately previous same-trade build's hero composition or font pair when the brand does not call for it, and do not add the repeated gimmicks listed below. The routine no longer fetches recent builds' screenshots (saves credits). The table below is a record of what to avoid as a *display* face by habit, not a shopping list of alternatives to rotate through.
+
 The newest risk isn't the AI's defaults, it's **ours**. Every escape route written into a prompt becomes the next default. The routine's old font "starting points" turned into a house style within a month:
 
 ## Display / body faces used so far (from each repo's tailwind.config.js, Nov 2026)

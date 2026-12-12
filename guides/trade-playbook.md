@@ -1,5 +1,8 @@
 # Trade playbook
 
+> **Read `proportionate-design.md` first (Dec 2026).** The signature ideas below are optional extras for tier M/L, not requirements. A trade site that is a clear photo, a plain list of services, work photos and a phone number is a good site.
+
+
 Starting ideas per trade. They are prompts for thinking, not templates: check `house-fingerprint.md` and pick the one the recent builds didn't use, and always prefer an idea that uses **this client's real photos and details**. Each trade lists several signature ideas so consecutive builds in the same trade still differ.
 
 **Island-wide ideas (any trade):** an SVG parish map of Guernsey that lights up the parishes served (tap a parish → what we do there); a route line drawn across the island; the coastline as a section edge; granite texture used once; tide/water lines; a "St Peter Port → Vale" journey as the page's scroll path. Never a Google Map as the hero.
