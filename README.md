@@ -1,32 +1,38 @@
 # SarniaSites design references
 
-The visual library the build routine (and Toby and Tom) look at before designing a client draft. Everything here is **for reference only**: borrow the technique, never the content, wording, logos, photos or drawings of another site.
+The library the build routine (and Toby and Tom) read before designing a client draft. Everything here is for reference only: borrow the technique, never the content, wording, logos, photos or drawings of another site.
+
+**The one rule (Dec 2026): be proportionate.** Good small-business sites feel human because every visible element is tied to a fact about the business, and they are calm enough that a visitor knows what to do in five seconds. Over-built is as much slop as generic. Start with `guides/proportionate-design.md`.
 
 ```
-00-our-best-work/   the bar: sarnia.site, World Aid Walk, Pure Reflections, Datum (+ why they work)
-heroes/             ~35 hero screenshots sorted into 14 layout archetypes (README explains each)
-anti-examples/      what generic / AI / template trade sites look like (never build like this)
-guides/             typography, colour, branding + graphics, motion, libraries + Figma,
-                    AI-slop tells, a trade playbook, and the studio's own "house fingerprint"
-tools/slop-lint.mjs Playwright check that fails a draft on measurable AI-template tells
-research/           the full research report behind the guides (sources cited inline)
+guides/proportionate-design.md   READ FIRST: size tiers, hero rules, spacing, motion budget, the five tests
+guides/reference-teardowns.md    upclimbing.gg and the SarniaSites Ridgeline Roofing hero, taken apart
+guides/content-triage.md         what to take from a Facebook pack, photos, page count, copy
+guides/local-functional.md       opening hours, maps, contact, JSON-LD (code included)
+guides/fonts-and-colour-shortlist.md   fonts and palettes chosen from the brand
+industries/                      one brief per business type (trades, shop, food, beauty, charity, professional, venues)
+routine/                         the current build routine prompt, and the previous one for rollback
+research/                        the sourced report and raw notes behind the rules (small-business-anti-slop-report.md)
+00-our-best-work/                craft bar: sarnia.site, World Aid Walk, Pure Reflections, Datum (ambitious; not the default)
+heroes/                          ~35 hero screenshots in 14 archetypes (now for tier L only)
+anti-examples/                   what generic trade sites look like
+guides/ (older)                  typography, colour, branding, motion, trade playbook, slop tells, house fingerprint
+tools/slop-lint.mjs              Playwright check for measurable AI-template tells
 ```
 
-## How the routine should use this (in order)
+## How the routine uses it (in order)
 
-1. Read `00-our-best-work/README.md` — what makes our best sites work, and the house-convergence warning.
-2. Read `guides/house-fingerprint.md`, then check the most recent SarniaSites builds (it explains how). Whatever they used for display font, hero archetype and signature idea is off the table for this build.
-3. Open `heroes/README.md`, look at every image in the two or three archetypes that suit this client's real assets, and pick one on purpose.
-4. Use `guides/trade-playbook.md` for the trade's signature ideas, motifs and starting palettes, then `guides/typography.md` and `guides/colour.md` to choose the type pairing and palette **from the client's brand**, not from the model's habits.
-5. Build. Keep `guides/branding-graphics-and-photos.md` and `guides/motion-and-interaction.md` open.
-6. Before the review passes, read `guides/ai-slop-tells-and-fixes.md` and run the lint:
+1. `guides/proportionate-design.md`, then `guides/reference-teardowns.md`.
+2. The matching `industries/<type>.md`, then `guides/content-triage.md`.
+3. `guides/fonts-and-colour-shortlist.md` and `guides/local-functional.md`.
+4. Only for a tier L business with a strong unusual asset: `heroes/README.md` and the older guides.
+5. Build, then run the slop lint:
    ```bash
    python3 -m http.server 8080 &   # from the site folder
-   node /tmp/benchmarks/design-references/tools/slop-lint.mjs http://localhost:8080/ --avoid-fonts "Font A,Font B"
+   node /tmp/benchmarks/design-references/tools/slop-lint.mjs http://localhost:8080/ --avoid-fonts "Fraunces,Bricolage Grotesque"
    ```
-   `--avoid-fonts` = the display faces of the last few studio builds. Fix every FAIL; look at every WARN.
-7. Compare your screenshots with `00-our-best-work/` and `anti-examples/`. If yours sits closer to the anti-examples, redo it.
+   Fix every FAIL; look at every WARN.
 
 ## Adding references
 
-Save desktop screenshots at 1280–1440px wide as JPEG (quality ~82) into the right `heroes/` folder, named `site-name-what-to-notice.jpg`, and add a line to `heroes/README.md`. Prefer small local businesses and trades over SaaS. If a reference starts appearing in several of our builds, it has become a template: note it in `guides/house-fingerprint.md`.
+Save desktop screenshots at 1280 to 1440px wide as JPEG (quality about 82) into the right `heroes/` folder, named `site-name-what-to-notice.jpg`, and add a line to `heroes/README.md`. Prefer small local businesses and trades over SaaS. Still to do: screenshots (390px and desktop) of upclimbing.gg, the Ridgeline build and the industry exemplar sites listed in `industries/README.md`.
