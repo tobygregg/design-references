@@ -1,6 +1,6 @@
 # Content triage: from a Facebook pack to a useful site
 
-The pack is research material, not content to display. A good small-business site uses maybe a fifth of it. No designer source on the Facebook-to-site workflow was found; the rules below rest on two sourced findings and common sense. **[S]** sourced, **[I]** inference.
+The pack is research material, not content to display. A good small-business site uses roughly a third of it (enough that the page feels full, not a bare skeleton). No designer source on the Facebook-to-site workflow was found; the rules below rest on two sourced findings and common sense. **[S]** sourced, **[I]** inference.
 
 - Images that carry information get attention; decorative and stock images are ignored (NN/g). [S]
 - Missing or out-of-date prices and contact details put visitors off (BrightLocal 2019, US survey; 29% are also put off by a site with no images). [S]
@@ -15,7 +15,7 @@ The pack is research material, not content to display. A good small-business sit
 | Opening hours (and what to do out of hours), phone, address, WhatsApp | Event posts, hiring ads, jokes, memes, shared posts |
 | Real photos of the work, people, premises, product | Blurry, duplicate, screenshot-of-a-post, text-on-image and collage photos |
 | Credentials only if the business states them (Gas Safe, NICEIC, insured) | Anything you cannot trace to the pack |
-| 3 to 6 genuine written reviews (first name + initial), only if they exist | Invented testimonials, star rows, "trusted by" strips |
+| 3 to 6 genuine written reviews (first name + initial); if there are none, clearly marked placeholder cards ("Your review here"), never invented ones | Invented testimonials, star rows, "trusted by" strips |
 
 ## Photos
 

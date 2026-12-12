@@ -1,5 +1,8 @@
 # Proportionate design: the rule that sits above every other guide
 
+> **Dial update (Dec 2026):** the calm builds felt too empty. The target is about a third of the way back toward lively, still leaning calm. Allowed again, in proportion to the tier: subtle graphics in the brand's line style (including in the services block, and one or two light accents in the hero), gentle scroll reveals, up to two very subtle ambient loops (tier S one), a reviews section on every site (with clearly marked placeholder cards when there are no real reviews; never invented ones), and a fuller page (about, how it works, areas, closing call to action). Hero layouts may vary (full-bleed photo is the default; split with a trade-shaped crop, type-led, or overlapping panel also fine). Still banned: crowded heroes, stat strips, tickers, stickers, collages, illustrated scenes, filler images and effects for their own sake. Where this note and the sections below disagree, this note wins.
+
+
 **The failure we keep having is no longer "looks like AI defaults". It is "tries too hard".** A small sandwich shop got a hero with an illustrated scene, floating cards, a ticker, three motifs and a signature animation. Nobody knew where to look or what to tap. That is slop too: unchosen decoration, just more of it.
 
 The research (see `research/small-business-anti-slop-report.md`) agrees on one thing: sites feel human-made when **every visible element is tied to a fact about the business** (a real photo of their work, a colour from their logo, their phone number, their prices and hours) and the page is calm enough that the visitor knows what to do in five seconds.
