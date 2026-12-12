@@ -36,3 +36,7 @@ tools/slop-lint.mjs              Playwright check for measurable AI-template tel
 ## Adding references
 
 Save desktop screenshots at 1280 to 1440px wide as JPEG (quality about 82) into the right `heroes/` folder, named `site-name-what-to-notice.jpg`, and add a line to `heroes/README.md`. Prefer small local businesses and trades over SaaS. Still to do: screenshots (390px and desktop) of upclimbing.gg, the Ridgeline build and the industry exemplar sites listed in `industries/README.md`.
+
+## Tools
+- tools/slop-lint.mjs: scans a served site for AI-slop tells.
+- tools/type-check.py: measures rendered type sizes, line counts, overflow, small text and duplicate buttons at 390, 768 and 1440 (Playwright, Python). Run it on every page before finishing.

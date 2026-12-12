@@ -1,5 +1,8 @@
 # Proportionate design: the rule that sits above every other guide
 
+> **Dial update 2 (Dec 2026):** builds were calm but all alike and the headlines were too big (104 to 118px). Now: tailor every build (different hero composition, nav, type and section rhythm from the last five), bring back studio craft and a few considered motion moments, and keep h1 at 56 to 88px on desktop. Limits are enforced by tools/type-check.py. See routine/build-routine-prompt.md sections 'Not a template company' and 6.
+
+
 > **Dial update (Dec 2026):** the calm builds felt too empty. The target is about a third of the way back toward lively, still leaning calm. Allowed again, in proportion to the tier: subtle graphics in the brand's line style (including in the services block, and one or two light accents in the hero), gentle scroll reveals, up to two very subtle ambient loops (tier S one), a reviews section on every site (with clearly marked placeholder cards when there are no real reviews; never invented ones), and a fuller page (about, how it works, areas, closing call to action). Hero layouts may vary (full-bleed photo is the default; split with a trade-shaped crop, type-led, or overlapping panel also fine). Still banned: crowded heroes, stat strips, tickers, stickers, collages, illustrated scenes, filler images and effects for their own sake. Where this note and the sections below disagree, this note wins.
 
 
