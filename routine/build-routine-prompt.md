@@ -12,6 +12,18 @@ So: **be proportionate. Scale the site to the business. Make it useful before yo
 
 This is a 25 to 45 minute job. Spend effort on: the tier decision and plan, the photo selection, the hero, the copy, the useful details (hours, map, contact) and the final checks. Do the work yourself: no subagents, no web searching (every fact comes from the pack). Use shallow clones, grep and targeted line ranges. Process all images in one script. Take viewport screenshots while iterating (390 and 1440) and full-page shots only for the review pass and the final _shots. Run npm run build once per batch of edits. Playwright is already installed. Keep the final report short. Never cut: the design plan, the copy edit, any safety check, the form, SEO, thanks/404, _shots, the README.
 
+## Why previous drafts were rejected (don't repeat any of it)
+
+Too generic or too AI: dumping the Facebook scrape onto the page (review counts, "100% recommend", review quotes stuffed into service cards, FAQ answers built from review snippets); cringe copy ("Drag. Compare. Believe it.", "Not your average window cleaner.", "Locked out in Guernsey?", a rhyme on the Plumb Doctor site, "you've probably seen the van" on Supreme); a whole section about a van; glossy clip-art (a shiny 3D padlock), dark-and-gold "premium template" looks, floating glass stat badges; every section the same (small label, one heading, a row of identical cards), and the first Datum draft, which was tidy and forgettable.
+
+Too much: crowded heroes with too many things going on, graphics and animation for their own sake, images used just to fill space, and a small business site that feels like a launch page.
+
+Too thin: a build finished in under 3 minutes with 19 KB of HTML and no motion at all. **Calm is not bare.** The work shows in the photo selection and crop, the hero's scale and contrast, spacing, type, hover and focus states, a considered mobile layout, clean copy and the useful details being right. Easy Reach's client asked for a fuller hero, some animation and real photos instead of generic graphics, so read that as "real and polished", not "busy".
+
+## How it still looks great and a bit epic (without clutter)
+
+Epic comes from scale, one strong photo, confident type and restraint, not from piling on effects: a hero photo shown big and sharp, a headline set at 5 to 9x body size with tight leading, generous but varied spacing, a clean photo treatment, one smooth entrance and good hover feedback. If a draft feels flat, fix it with a better crop, bigger type or better spacing, never with extra decoration.
+
 ## What to study (short, in this order)
 
 Clone the reference library once: GIT_TERMINAL_PROMPT=0 git clone --depth 1 https://github.com/tobygregg/design-references /tmp/benchmarks/design-references || true
@@ -57,6 +69,8 @@ If the repo already has a site from an earlier run, replace it completely with a
 
 ## 3. Decide the tier, then plan (before any code)
 
+If a frontend-design skill is available, load it first and use it for the typography and layout decisions (it must never override the proportionate rules above).
+
 Read the pack (BRIEF.md, data.json, the contact sheet), then write a short plan in your scratch notes (it goes in your final report, not the repo):
 
 1. **Tier.** S (small: sandwich shop, dog walker, nail studio, one-person trade, thin pack), M (medium: trade with 4 to 8 services, pet shop, small salon, cafe with a real menu), or L (large: counsellor, venue with prices and a timetable, firm with many services and lots of real photos, charity). One line on why.
@@ -86,6 +100,8 @@ Leave out old or irrelevant posts (hiring ads, COVID notices, Christmas closures
 
 We are picky about copy. Plain, specific, confident, warm. British English. Short sentences. Say what is included and why it matters. Write the way the owner would say it on the phone, using the tone and details in the pack, never inventing claims. Headline = what they do + where, or one short confident line. Every section has at least one concrete detail (a place, a price, a service, a time). Buttons say what happens ("Call 07781 000000", "Book a table", "Get a quote"). Section headings are plain labels in sentence case. Do not use puns, rhymes or jokey asides.
 
+Approved examples to match in tone: "Painting and decorating, done properly." then "Careful prep, protected homes and a finish that holds up."; "Serviced. Supplied. Repaired." (a literal list of real services is the only allowed three-word tagline); "A yearly service keeps your oil boiler running safely and efficiently, and keeps most manufacturer warranties valid." Use sentence case, never Title Case.
+
 Also banned (the rest of this section): rhetorical-question openers, fake-drama fragments, "Not your average...", "More than just...", "we're not just X, we're Y", "look no further", "your trusted partner", "one-stop shop", "elevate", "seamless", "unparalleled", "passionate", "tailored solutions", "unlock", "empower", "cutting-edge", "delve", "nestled", "vibrant", "testament", "we pride ourselves", "in today's...", three-adjective triads, a subheading that repeats the heading's words, and more than about one em dash per 150 words. Anything not backed by the pack: prices, years trading, accreditations, insurance, guarantees, "free quotes" unless the business says so.
 
 
@@ -105,11 +121,13 @@ Also banned (the rest of this section): rhetorical-question openers, fake-drama 
 
 **Motion (budget).** One easing curve sitewide (for example cubic-bezier(0.22, 1, 0.36, 1)), with durations and delays varied by role. Hero: headline, line and buttons rise 12 to 16px and fade in once, staggered, finished within about a second; an optional slow photo drift on desktop. Feedback: buttons lift and press, links get an underline, visible focus states, form field and submit states, 100 to 200ms. Scroll reveals: optional, only on images and secondary blocks, once, 12px, under 400ms, never on paragraphs. No parallax, scroll-jacking, tickers, marquees, counters, cursor effects or ambient loops (one ambient loop at most, tier L only, only if it shows the service). Animate transform and opacity only; never transition-all, animate-bounce or animate-pulse. Honour prefers-reduced-motion: the page must look finished with all motion off.
 
+**Interaction essentials.** Visible :focus-visible styles on every link, button and field; the header may shrink or change on scroll and the nav shows the active section (tier L); the lightbox, mobile menu and any accordion transition smoothly and close with Esc; form fields have clear focus, inline validation and a loading then success state. Keep these crisp and quiet.
+
 **Type.** One display face plus one body face from fonts-and-colour-shortlist.md (plus at most one small script or mono accent), chosen from the logo lettering and the trade's personality, self-hosted (@fontsource, OFL licence kept). Never use Inter, Roboto, Poppins, Montserrat, Open Sans, Lato, Nunito, Raleway, Geist, Space Grotesk, Plus Jakarta Sans, Syne, DM Sans or Playfair Display. Avoid by habit as the display face: Fraunces, Bricolage Grotesque, Young Serif, Instrument Serif, Figtree, Hanken Grotesk, Manrope, Archivo, Barlow Condensed, Gloock, Outfit, Public Sans. Body 17 to 18px, line-height 1.5 to 1.65, measure about 65 characters. Display leading 0.92 to 1.1. No serif-italic accent word inside a sans headline. Variable packages register as "<Name> Variable".
 
 **Colour.** From the logo or hero photo: one dominant colour, one supporting colour at most, one reserved action colour (Call, Book, links), tinted neutrals (a warm off-white and a tinted dark; never pure #000 or #fff grounds, never Tailwind default slate or gray). Body text 4.5:1. No purple or indigo gradients, gradient text, glow, neon on black, dark-and-gold (unless the logo is exactly that), or cream plus serif plus terracotta as a reflex. Name colours in tailwind.config.js by role with a comment on where each was sampled.
 
-**Layout and spacing.** 4/8px scale. Container about 1200 to 1240px, side gutter clamp(20px, 5vw, 64px). Section padding about clamp(4rem, 8vw, 7rem), varied rather than identical. Left-align body copy. Let section structure follow the content (a price list is a table, a menu is a list), do not invent a new component per section; at most one grid of identical cards on the whole page. Alternate a warm off-white with one brand tone for rhythm.
+**Layout and spacing.** 4/8px scale. Container about 1200 to 1240px, side gutter clamp(20px, 5vw, 64px). Section padding about clamp(4rem, 8vw, 7rem), varied rather than identical. Left-align body copy. Let section structure follow the content (a price list is a table, a menu is a list), do not invent a new component per section; at most one grid of identical cards on the whole page, and no more than one or two small uppercase eyebrow labels on the whole page. Alternate a warm off-white with one brand tone for rhythm.
 
 **Branding.** The logo in the header at a legible size, in the footer and as the favicon. If it is small or blurry (under about 600px wide), redraw it as a faithful clean SVG: same lettering, layout and colours, never a different logo. Colours come from the logo or banner. Do not describe the logo, van or colours in words, and never build a section about a vehicle, a graphic or the logo.
 
@@ -122,7 +140,7 @@ Don't add any SarniaSites branding, badge or popup to the draft. The preview lin
 - **Hero:** as above.
 - **Services (or menu, or what they stock):** the most important section. A plain, scannable list or rows: name, one or two sentences, a price where the pack has one. A photo only where it shows the thing. An interactive explorer only if the content really benefits from it, never as decoration. Not a blocky wall of cards.
 - **Recent work:** a gallery of the best photos with a lightbox (swipe on mobile, arrows and Esc on desktop, captions), only with 6 or more real photos.
-- **Before and after:** only for visual-transformation trades with genuine pairs.
+- **Before and after:** only for visual-transformation trades with genuine pairs; a draggable slider that works with pointer, touch and keyboard.
 - **Prices or fees:** wherever the pack states them. Own page for tier L if long.
 - **Opening hours, address and map:** follow guides/local-functional.md. Hours as a plain list with honest caveats; an optional "open now" line only if the hours are clear and regular. Address as text plus a Get directions link. An embedded map only if the visitor needs to find a shop or venue, and only click-to-load. No address in the pack (mobile trades): show the area covered in text instead.
 - **Optional, only when there is real material:** how a job runs (steps), a short about, testimonials (3 to 6 written reviews, first name + surname initial, no Facebook labels or counts), areas served, an FAQ (only with 4 or more real questions the pack answers).
@@ -146,7 +164,8 @@ Serve the folder and take full-page screenshots at 390, 768 and 1440. Compare wi
 1. **Five-second test** at 390 x 844: what does the first screen say, what is the one thing to tap? Headline and Call button visible without scrolling?
 2. **Purpose test:** every section and image answers a customer question. Delete the rest.
 3. **Calm test:** blur or shrink the screenshot. One focal point per screen? Fewer than about six distinct elements in the hero? No stickers, tickers, badges, chips or stat strips? No image that is only there to fill space?
-4. **Size test:** is the ambition proportionate to this business?
+4. **Size test:** is the ambition proportionate to this business? And the swap test: cover the logo and name; if the layout and copy would work unchanged for another trade, the real details (photo, place, services, prices) are not doing enough.
+   Also the thin test: if it feels bare, improve the crop, type scale and spacing, and check the page is not under about 25 KB of real content.
 5. **Phone test:** a working tel: link in the header, hero, sticky bar and contact section; hours, address and a directions link present; form works and posts to the right place.
 6. **Interaction check:** hover, focus and tap every button, link, form field, the lightbox and the mobile menu.
 7. **Copy pass:** read every line as a picky editor. Delete anything that narrates evidence, quotes stats, mentions Facebook, describes a photo, uses a banned phrase or is filler, then cut another 20 to 30% of the words.
@@ -175,6 +194,7 @@ Final checklist, all true before you push:
 - [ ] SEO, OG image, favicons and manifest, JSON-LD, sitemap, robots, thanks and 404 pages
 - [ ] All paths relative; no broken images or links; no console errors
 - [ ] Every fact traceable to the pack; standing instructions and site notes all carried out
+- [ ] No more than one or two eyebrow labels; at most one grid of identical cards; no stock-looking clip-art, no unDraw or Storyset-style art, no emoji
 - [ ] Slop lint run with no FAILs (or a stated reason for each)
 
 
